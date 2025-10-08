@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Desain Grafis: Tipografi, Warna, dan Adobe Photoshop</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            padding: 30px;
+            overflow: hidden;
+        }
+        h1 {
+            text-align: center;
+            color: #4a5568;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #718096;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+        .quiz-section {
+            margin-bottom: 30px;
+        }
+        .question {
+            background: #f7fafc;
+            border-left: 5px solid #667eea;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        .question h3 {
+            margin-top: 0;
+            color: #2d3748;
+        }
+        .options {
+            list-style: none;
+            padding: 0;
+        }
+        .options li {
+            margin-bottom: 10px;
+        }
+        .options input[type="radio"] {
+            margin-right: 10px;
+        }
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            transition: transform 0.2s;
+        }
+        button:hover {
+            transform: scale(1.05);
+        }
+        #result {
+            text-align: center;
+            font-size: 18px;
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            display: none;
+        }
+        .success { background: #c6f6d5; color: #22543d; }
+        .warning { background: #fed7d7; color: #742a2a; }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #a0aec0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kuis Desain Grafis</h1>
+        <p class="subtitle">Mencakup Tipografi, Teori Warna, dan Dasar Adobe Photoshop</p>
+        
+        <form id="quizForm">
+            <!-- Pertanyaan Tipografi -->
+            <div class="quiz-section">
+                <h2>Bagian 1: Tipografi</h2>
+                <div class="question">
+                    <h3>1. Apa itu kerning dalam tipografi?</h3>
+                    <ul class="options">
+                        <li><input type="radio" name="q1" value="a"> a) Jarak antar baris teks</li>
+                        <li><input type="radio" name="q1" value="b"> b) Penyesuaian jarak antar huruf</li>
+                        <li><input type="radio" name="q1" value="c"> c) Ukuran font keseluruhan</li>
+                        <li><input type="radio" name="q1" value="d"> d) Gaya tulisan miring</li>
+                    </ul>
+                </div>
+                <div class="question">
+                    <h3>2. Font jenis apa yang sering digunakan untuk teks panjang karena mudah dibaca?</h3>
+                    <ul class="options">
+                        <li><input type="radio" name="q2" value="a"> a) Sans-serif</li>
+                        <li><input type="radio" name="q2" value="b"> b) Serif</li>
+                        <li><input type="radio" name="q2" value="c"> c) Script</li>
+                        <li><input type="radio" name="q2" value="d"> d) Display</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Pertanyaan Warna -->
+            <div class="quiz-section">
+                <h2>Bagian 2: Teori Warna</h2>
+                <div class="question">
+                    <h3>3. Model warna RGB digunakan untuk apa?</h3>
+                    <ul class="options">
+                        <li><input type="radio" name="q3" value="a"> a) Cetak (print)</li>
+                        <li><input type="radio" name="q3" value="b"> b) Layar digital</li>
+                        <li><input type="radio" name="q3" value="c"> c) Desain web saja</li>
+                        <li><input type="radio" name="q3" value="d"> d) Animasi 3D</li>
+                    </ul>
+                </div>
+                <div class="question">
+                    <h3>4. Warna komplementer adalah warna yang...</h3>
+                    <ul class="options">
+                        <li><input type="radio" name="q4" value="a"> a) Berdekatan di roda warna</li>
+                        <li><input type="radio" name="q4" value="b"> b) Berlawanan di roda warna</li>
+                        <li><input type="radio" name="q4" value="c"> c) Sama hue tapi beda saturasi</li>
+                        <li><input type="radio" name="q4" value="d"> d) Abu-abu netral</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Pertanyaan Adobe Photoshop -->
+            <div class="quiz-section">
+                <h2>Bagian 3: Dasar Adobe Photoshop</h2>
+                <div class="question">
+                    <h3>5. Tool apa di Photoshop yang digunakan untuk memilih area berbentuk persegi atau lingkaran?</h3>
+                    <ul class="options">
+                        <li><input type="radio" name="q5" value="a"> a) Lasso Tool</li>
+                        <li><input type="radio" name="q5" value="b"> b) Marquee Tool</li>
+                        <li><input type="radio" name="q5" value="c"> c) Magic Wand Tool</li>
+                        <li><input type="radio" name="q5" value="d"> d) Crop Tool</li>
+                    </ul>
+                </div>
+                <div class="question">
+                    <h3>6. Apa fungsi utama Layer di Photoshop?</h3>
+                    <ul class="options">
+                        <li><input type="radio" name="q6" value="a"> a) Menyimpan file</li>
+                        <li><input type="radio" name="q6" value="b"> b) Mengatur elemen desain secara terpisah</li>
+                        <li><input type="radio" name="q6" value="c"> c) Mengubah ukuran gambar</li>
+                        <li><input type="radio" name="q6" value="d"> d) Menambahkan filter otomatis</li>
+                    </ul>
+                </div>
+                <div class="question">
+                    <h3>7. Shortcut keyboard untuk Brush Tool di Photoshop adalah...</h3>
+                    <ul class="options">
+                        <li><input type="radio" name="q7" value="a"> a) B</li>
+                        <li><input type="radio" name="q7" value="b"> b) L</li>
+                        <li><input type="radio" name="q7" value="c"> c) V</li>
+                        <li><input type="radio" name="q7" value="d"> d) E</li>
+                    </ul>
+                </div>
+            </div>
+
+            <button type="button" onclick="submitQuiz()">Submit Kuis</button>
+        </form>
+
+        <div id="result"></div>
+        
+        <footer>
+            <p>Buatan BLACKBOX.AI Assistant | Kuis ini berdasarkan materi dasar desain grafis. Jawaban benar: 1-b, 2-b, 3-b, 4-b, 5-b, 6-b, 7-a</p>
+        </footer>
+    </div>
+
+    <script>
+        function submitQuiz() {
+            const form = document.getElementById('quizForm');
+            const formData = new FormData(form);
+            const answers = {
+                q1: 'b', q2: 'b', q3: 'b', q4: 'b', q5: 'b', q6: 'b', q7: 'a'
+            };
+            let score = 0;
+            let total = Object.keys(answers).length;
+
+            for (let key in answers) {
+                const userAnswer = formData.get(key);
+                if (userAnswer === answers[key]) {
+                    score++;
+                }
+            }
+
+            const resultDiv = document.getElementById('result');
+            resultDiv.style.display = 'block';
+            if (score >= total * 0.7) {
+                resultDiv.className = 'success';
+                resultDiv.innerHTML = `Selamat! Skor Anda: ${score}/${total} (Nilai bagus!)`;
+            } else {
+                resultDiv.className = 'warning';
+                resultDiv.innerHTML = `Skor Anda: ${score}/${total}. Coba pelajari lagi materi Tipografi, Warna, dan Photoshop!`;
+            }
+        }
+    </script>
+</body>
+</html>
